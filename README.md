@@ -1,6 +1,6 @@
 # catchbin CLI
 
-> **catchbin is discontinued.** The project stopped on 2026-10-31 without launching. This repository is archived and kept for reference only. It is not maintained, and the `catchbin.io` service does not exist.
+> **catchbin is discontinued.** The project stopped on 2026-10-31 without launching. This repository is archived and kept for reference only. It is not maintained, and the `catchbin.io` service does not exist. To see what catchbin was, visit the [showcase](https://showcase.catchbin.io/).
 
 > Forward webhooks to your own machine — the localhost-touching half of catchbin, a webhook inspector with persistence.
 
