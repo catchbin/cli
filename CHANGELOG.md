@@ -12,6 +12,12 @@ tracks the public API major (`/v1` ↔ `1.x`).
 
 Releases before `0.1.4` predate this file and are not recorded here.
 
+## [Unreleased]
+
+## [0.1.9] — 2026-12-29
+
+- Updated bundled libraries to pick up upstream fixes.
+
 ## [0.1.8] — 2026-12-27
 
 No user-facing changes.
